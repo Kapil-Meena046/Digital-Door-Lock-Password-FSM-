@@ -1,0 +1,187 @@
+$date
+	Wed Dec 16 09:49:13 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_door_lock $end
+$var wire 1 ! unlock $end
+$var reg 1 " clk $end
+$var reg 1 # key_bit $end
+$var reg 1 $ key_valid $end
+$var reg 1 % rst $end
+$var integer 32 & fail_count [31:0] $end
+$var integer 32 ' pass_count [31:0] $end
+$scope module uut $end
+$var wire 1 " clk $end
+$var wire 1 # key_bit $end
+$var wire 1 $ key_valid $end
+$var wire 1 % rst $end
+$var wire 1 ! unlock $end
+$var parameter 3 ( S0 $end
+$var parameter 3 ) S1 $end
+$var parameter 3 * S2 $end
+$var parameter 3 + S3 $end
+$var parameter 3 , S4 $end
+$var reg 3 - state [2:0] $end
+$upscope $end
+$scope task check_result $end
+$var reg 1 . expected $end
+$upscope $end
+$scope task enter_bit $end
+$var reg 1 / bit_value $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 ,
+b11 +
+b10 *
+b1 )
+b0 (
+$end
+#0
+$dumpvars
+x/
+x.
+b0 -
+b0 '
+b0 &
+1%
+0$
+0#
+0"
+0!
+$end
+#5000
+1"
+#10000
+0"
+#15000
+1"
+#20000
+1/
+0%
+0"
+#25000
+1"
+#30000
+1$
+1#
+0"
+#35000
+b1 -
+1"
+#40000
+0/
+0#
+0$
+0"
+#45000
+1"
+#50000
+1$
+0"
+#55000
+b10 -
+1"
+#60000
+0$
+0"
+#65000
+1"
+#70000
+1$
+0"
+#75000
+b0 -
+1"
+#80000
+1/
+0$
+0"
+#85000
+1"
+#90000
+1$
+1#
+0"
+#95000
+b1 -
+1"
+#100000
+b1 '
+0.
+0#
+0$
+0"
+#105000
+1"
+#110000
+b0 -
+1%
+0"
+#115000
+1"
+#120000
+0%
+0"
+#125000
+1"
+#130000
+1$
+1#
+0"
+#135000
+b1 -
+1"
+#140000
+0/
+0#
+0$
+0"
+#145000
+1"
+#150000
+1$
+0"
+#155000
+b10 -
+1"
+#160000
+1/
+0$
+0"
+#165000
+1"
+#170000
+1$
+1#
+0"
+#175000
+b11 -
+1"
+#180000
+0#
+0$
+0"
+#185000
+1"
+#190000
+1$
+1#
+0"
+#195000
+1!
+b100 -
+1"
+#200000
+b11 '
+1.
+0#
+0$
+0"
